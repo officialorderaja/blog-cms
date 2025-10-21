@@ -1,0 +1,25 @@
+
+[
+  {
+    "id": "1",
+    "title": "The Ultimate Guide to React Performance Optimization",
+    "slug": "react-performance-optimization",
+    "content": "\nReact's virtual DOM is fast, but that doesn't mean you can't build a slow React app. In this guide, we'll explore key strategies for making your applications fly.\n\n## 1. Memoization with React.memo and useMemo\nMemoization is a powerful technique to prevent unnecessary re-renders.\n\n### React.memo\nWrap your functional components with `React.memo` to prevent re-rendering if their props haven't changed.\n\n```jsx\nconst MyComponent = React.memo(function MyComponent(props) {\n  /* render using props */\n});\n```\n\n### useMemo\nUse the `useMemo` hook to memoize expensive calculations. The calculation will only re-run if one of the dependencies has changed.\n\n## 2. Code Splitting with React.lazy\nCode splitting can dramatically reduce your initial bundle size. By using `React.lazy` and Suspense, you can load components only when they are needed.\n\n```jsx\nconst OtherComponent = React.lazy(() => import('./OtherComponent'));\n\nfunction MyComponent() {\n  return (\n    <div>\n      <Suspense fallback={<div>Loading...</div>}>\n        <OtherComponent />\n      </Suspense>\n    </div>\n  );\n}\n```\n\n## 3. Virtualizing Long Lists\nFor long lists of data, rendering every item can be a performance bottleneck. Libraries like `react-window` or `react-virtualized` render only the items visible in the viewport, significantly improving performance.\n    ",
+    "author": "Jane Doe",
+    "publicationDate": "2023-10-26T10:00:00Z",
+    "metaDescription": "Learn advanced techniques for optimizing your React application's performance, including memoization, code splitting, and list virtualization.",
+    "featuredImage": "https://picsum.photos/seed/react/1200/630",
+    "tags": ["React", "Performance", "JavaScript"]
+  },
+  {
+    "id": "2",
+    "title": "Mastering Tailwind CSS for Modern Web Design",
+    "slug": "mastering-tailwind-css",
+    "content": "\nTailwind CSS is a utility-first CSS framework that allows for rapid UI development without ever leaving your HTML.\n\n## Core Concepts\nThe fundamental idea behind Tailwind is to provide low-level utility classes that you can compose to build any design directly in your markup.\n\n### Utility-First\nInstead of writing CSS like `.card { background-color: white; border-radius: 0.5rem; }`, you use classes:\n```html\n<div class=\"bg-white rounded-lg shadow-md p-6\">\n  <!-- content -->\n</div>\n```\n\n### Responsive Design\nTailwind makes responsive design intuitive with prefixes like `md:` and `lg:` that apply styles only at specific breakpoints.\n\n```html\n<img class=\"w-16 md:w-32 lg:w-48\" src=\"...\">\n```\n\n## Just-in-Time (JIT) Compiler\nThe JIT compiler generates your CSS on-demand by scanning your template files for class names. This results in lightning-fast build times and a tiny production CSS file, as it only includes the styles you are actually using. It's a game-changer for the framework.\n    ",
+    "author": "John Smith",
+    "publicationDate": "2023-10-20T14:30:00Z",
+    "metaDescription": "A comprehensive guide to mastering Tailwind CSS, from its core utility-first principles to advanced features like the JIT compiler.",
+    "featuredImage": "https://picsum.photos/seed/tailwind/1200/630",
+    "tags": ["Tailwind CSS", "CSS", "Web Design"]
+  }
+]
